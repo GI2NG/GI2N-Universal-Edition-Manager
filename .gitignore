@@ -1,0 +1,10 @@
+# Données locales et sauvegardes du runner
+.gi2n-editions/
+data/
+donnees/
+logs/
+*.log
+.env
+.env.*
+Thumbs.db
+Desktop.ini
